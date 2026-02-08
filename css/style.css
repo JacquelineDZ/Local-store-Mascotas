@@ -1,0 +1,16 @@
+body{
+    background-image: url('../assets/images/fondo.jpg');
+    background-size: cover;
+    
+}
+#app{
+   
+    min-height: 100vh;
+    position: relative;
+}
+section{
+   padding-bottom: 20px;
+}
+footer{
+    margin-top: auto;
+}
